@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Início | Laboratório de Robótica - IFMS</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+    <body>
+        <header class="p-3 bg-dark text-white sticky-top">
+            <div class="container-fluid px-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3">
+                    <a href="index.html" aria-label="Ir para a página inicial"><img src="imgs/IFMS_texto.png" alt="IFMS" width="250" class="img-fluid"></a>
+                    <nav aria-label="Menu principal">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-success fw-bold" aria-current="page">Início</a></li>
+                            <li class="nav-item"><a href="sobre.html" class="nav-link px-2 text-white" >Sobre</a></li>
+                            <li class="nav-item"><a href="estudantes.html" class="nav-link px-2 text-white" >Estudantes</a></li>
+                            <li class="nav-item"><a href="atividades.html" class="nav-link px-2 text-white" >Atividades</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="b-example-divider"></div>
+            <section class="container col-xxl-8 px-4 py-5 container-principal">
+                <div class="row flex-lg-row-reverse align-items-center g-5 py-5 ajustar-responsividade">
+                    <div class="col-10 col-sm-8 col-lg-6">
+                        <img src="imgs/Feira de Robotica.png" class="d-block mx-lg-auto img-fluid" alt="Feira de Robótica" width="400" height="500">
+                    </div>
+                    <div class="col-lg-6">
+                        <h1 class="display-4 fw-bold text-white lh-1 mb-3 hero-title">Laboratório de <span>Robótica - IFMS</span></h1>
+                        <p class="lead text-white-50">Campus Campo Grande<br>Tecnologia, criatividade e trabalho em equipe para transformar ideias em soluções.</p>
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                            <a href="atividades.html" class="btn btn-success btn-lg px-4 me-md-2 btn-ifms">Conheça nossos projetos &rarr;</a>
+                            <a href="sobre.html" class="btn btn-outline-light btn-lg px-4">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="b-example-divider"></div>
+            <section class="container px-4 py-5" id="featured-3">
+                <h2 class="text-white pb-2 border-bottom">Destaques de Atividades</h2>
+                <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+                    <div class="col">
+                        <div class="feature-icon d-inline-flex align-items-center justify-content-center mb-3">
+                            <img src="imgs/projetos_icon.png" alt="Ícone de Projetos">
+                        </div>
+                        <h3 class="fs-2 text-white">Projetos</h3>
+                        <p class="text-white-50">Nos projetos, os estudantes colocam em prática conhecimentos de programação, eletrônica e mecânica para desenvolver soluções e protótipos de robótica.</p>
+                        <a href="atividades.html" class="pagina-link">Ver atividades &rarr;</a>
+                    </div>
+                    <div class="col">
+                        <div class="feature-icon d-inline-flex align-items-center justify-content-center mb-3">
+                            <img src="imgs/oficinas_icon.png" alt="Ícone de Oficinas">
+                        </div>
+                        <h3 class="fs-2 text-white">Oficinas</h3>
+                        <p class="text-white-50">As oficinas são momentos de aprendizado prático, em que os participantes exploram ferramentas, montam circuitos e compartilham conhecimentos.</p>
+                        <a href="atividades.html" class="pagina-link">Ver atividades &rarr;</a>
+                    </div>
+                    <div class="col">
+                        <div class="feature-icon d-inline-flex align-items-center justify-content-center mb-3">
+                            <img src="imgs/competicoes_icon.png" alt="Ícone de Competições">
+                        </div>
+                        <h3 class="fs-2 text-white">Competições</h3>
+                        <p class="text-white-50">As competições desafiam os estudantes a testar suas ideias, resolver problemas e trabalhar em equipe, colocando em prática o que aprenderam.</p>
+                        <a href="atividades.html" class="pagina-link">Ver atividades &rarr;</a>
+                    </div>
+                </div>
+            </section>
+            <div class="b-example-divider"></div>
+            <section class="album py-5">
+                <div class="container">
+                    <h2 class="text-white pb-2 border-bottom mb-4">Destaques de Estudantes</h2>
+                    <p class="text-white-50 small">Perfis fictícios e imagens ilustrativas usados somente para demonstrar o portal.</p>
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                        <div class="col">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_1.png" alt="Imagem ilustrativa de estudante montando um robô" class="card-img-top foto-estudante">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="h5 card-title">Lucas Andrade</h3>
+                                    <p class="card-text">Interessa-se por programação e eletrônica. Gosta de montar protótipos e testar sensores para entender como os robôs funcionam.</p>
+                                    <a class="btn btn-success mt-auto align-self-start" href="estudantes.html#lucas">Ver estudante</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_2.png" alt="Imagem ilustrativa de estudante apresentando um braço robótico" class="card-img-top foto-estudante">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="h5 card-title">Rafael Souza</h3>
+                                    <p class="card-text">Gosta de robótica e mecânica. Participa da construção de protótipos e dos testes de diferentes mecanismos.</p>
+                                    <a class="btn btn-success mt-auto align-self-start" href="estudantes.html#rafael">Ver estudante</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_3.png" alt="Imagem ilustrativa de estudante comemorando com uma medalha" class="card-img-top foto-estudante">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="h5 card-title">Mariana Lima</h3>
+                                    <p class="card-text">Tem interesse em desafios tecnológicos e trabalho em equipe. Gosta de colaborar na preparação e nos testes dos robôs.</p>
+                                    <a class="btn btn-success mt-auto align-self-start" href="estudantes.html#mariana">Ver estudante</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="b-example-divider"></div>
+            <section class="container px-4 py-5 paginas-principais">
+                <h2 class="pb-2 border-bottom text-white">Páginas Principais</h2>
+                <div class="row row-cols-1 row-cols-md-2 align-items-md-center g-5 py-5">
+                    <div class="col d-flex flex-column align-items-start gap-2">
+                        <h2 class="fw-bold text-white">Explore o Laboratório de Robótica</h2>
+                        <p class="text-white-50">Conheça mais sobre o Laboratório de Robótica do IFMS, os estudantes e as atividades desenvolvidas no Campus Campo Grande.</p>
+                        <a href="sobre.html" class="btn btn-success btn-lg">Saiba mais</a>
+                    </div>
+                    <div class="col">
+                        <div class="row row-cols-1 row-cols-sm-2 g-4">
+                            <div class="col d-flex flex-column gap-2">
+                                <div class="pagina-icone d-inline-flex align-items-center justify-content-center rounded-3">
+                                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="m3 10 9-7 9 7"/>
+                                        <path d="M5 9v12h14V9"/>
+                                        <path d="M9 21v-7h6v7"/>
+                                    </svg>
+                                </div>
+                                <h4 class="fw-semibold mb-0 text-white">Início</h4>
+                                <p class="text-white-50">Confira as novidades e os principais destaques do nosso laboratório.</p>
+                                <a href="index.html" class="pagina-link mt-auto">Acessar página &rarr;</a>
+                            </div>
+                            <div class="col d-flex flex-column gap-2">
+                                <div class="pagina-icone d-inline-flex align-items-center justify-content-center rounded-3">
+                                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="9"/>
+                                        <path d="M12 11v5"/>
+                                        <path d="M12 8h.01"/>
+                                    </svg>
+                                </div>
+                                <h4 class="fw-semibold mb-0 text-white">Sobre</h4>
+                                <p class="text-white-50">Saiba mais sobre os objetivos e as áreas de atuação do laboratório.</p>
+                                <a href="sobre.html" class="pagina-link mt-auto">Acessar página &rarr;</a>
+                            </div>
+                            <div class="col d-flex flex-column gap-2">
+                                <div class="pagina-icone d-inline-flex align-items-center justify-content-center rounded-3">
+                                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <circle cx="9" cy="7" r="4"/>
+                                        <path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                    </svg>
+                                </div>
+                                <h4 class="fw-semibold mb-0 text-white">Estudantes</h4>
+                                <p class="text-white-50">Conheça os integrantes e as atividades em que participam.</p>
+                                <a href="estudantes.html" class="pagina-link mt-auto">Acessar página &rarr;</a>
+                            </div>
+                            <div class="col d-flex flex-column gap-2">
+                                <div class="pagina-icone d-inline-flex align-items-center justify-content-center rounded-3">
+                                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                        <path d="M7 8h10"/>
+                                        <path d="M7 12h10"/>
+                                        <path d="M7 16h6"/>
+                                    </svg>
+                                </div>
+                                <h4 class="fw-semibold mb-0 text-white">Atividades</h4>
+                                <p class="text-white-50">Explore projetos, oficinas e desafios de robótica.</p>
+                                <a href="atividades.html" class="pagina-link mt-auto">Acessar página &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="container footer">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="estudantes.html">Estudantes</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="atividades.html">Atividades</a></li>
+                </ul>
+                <div class="text-center">
+                    <p class="text-white mb-1">Laboratório de Robótica — IFMS</p>
+                    <p class="text-white-50 mb-2">Instituto Federal de Mato Grosso do Sul — Campus Campo Grande</p>
+                    <p class="text-white-50 mb-2">Desenvolvido por: João Vitor dos Reis Almeida e Matheus Maurilio Portilho Vieira</p>
+                    <p class="mb-2"><a href="https://www.instagram.com/robotican.cg/" target="_blank" rel="noopener noreferrer" class="footer-instagram">Instagram: @robotican.cg</a></p>
+                    <p class="text-white-50 small mb-0">© 2026 — Projeto acadêmico de Construção de Páginas Web 2</p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

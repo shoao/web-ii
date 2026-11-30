@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Estudantes | Laboratório de Robótica - IFMS</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+    <body>
+        <header class="p-3 bg-dark text-white sticky-top">
+            <div class="container-fluid px-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3">
+                    <a href="index.html" aria-label="Ir para a página inicial"><img src="imgs/IFMS_texto.png" alt="IFMS" width="250" class="img-fluid"></a>
+                    <nav aria-label="Menu principal">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-white" >Início</a></li>
+                            <li class="nav-item"><a href="sobre.html" class="nav-link px-2 text-white" >Sobre</a></li>
+                            <li class="nav-item"><a href="estudantes.html" class="nav-link px-2 text-success fw-bold" aria-current="page">Estudantes</a></li>
+                            <li class="nav-item"><a href="atividades.html" class="nav-link px-2 text-white" >Atividades</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="b-example-divider"></div>
+            <section class="album py-5">
+                <div class="container">
+                    <h1 class="text-white pb-2 border-bottom">Nossos Estudantes</h1>
+                    <p class="text-white-50 mt-3">Conheça os estudantes, seus interesses e as atividades das quais participam.</p>
+                    <p class="text-white-50 small">Os perfis, nomes e atividades desta demonstração são fictícios. As fotos são ilustrações geradas pelo ChatGPT para a atividade acadêmica.</p>
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 mt-2">
+                        <div class="col" id="lucas">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_1.png" class="card-img-top foto-estudante" alt="Imagem ilustrativa de estudante montando um robô">
+                                <div class="card-body d-flex flex-column">
+                                    <h2 class="h5 card-title">Lucas Andrade</h2>
+                                    <p class="card-text">Interessa-se por programação e eletrônica. Gosta de montar protótipos e testar sensores para entender como os robôs funcionam.</p>
+                                    <p class="fw-semibold mb-2">Atividades:</p>
+                                    <ul>
+                                        <li><a class="link-success" href="detalhes-seguidor.html">Robô Seguidor de Linha</a></li>
+                                        <li><a class="link-success" href="detalhes-arduino.html">Oficina de Arduino</a></li>
+                                    </ul>
+                                    <button type="button" class="btn btn-outline-success mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#fotoModal1">Ampliar foto</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="rafael">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_2.png" class="card-img-top foto-estudante" alt="Imagem ilustrativa de estudante apresentando um braço robótico">
+                                <div class="card-body d-flex flex-column">
+                                    <h2 class="h5 card-title">Rafael Souza</h2>
+                                    <p class="card-text">Gosta de robótica e mecânica. Participa da construção de protótipos e dos testes de diferentes mecanismos.</p>
+                                    <p class="fw-semibold mb-2">Atividades:</p>
+                                    <ul>
+                                        <li><a class="link-success" href="detalhes-braco.html">Braço Robótico</a></li>
+                                        <li><a class="link-success" href="detalhes-arduino.html">Oficina de Arduino</a></li>
+                                    </ul>
+                                    <button type="button" class="btn btn-outline-success mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#fotoModal2">Ampliar foto</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="mariana">
+                            <div class="card shadow-sm h-100">
+                                <img src="imgs/estudante_3.png" class="card-img-top foto-estudante" alt="Imagem ilustrativa de estudante comemorando com uma medalha">
+                                <div class="card-body d-flex flex-column">
+                                    <h2 class="h5 card-title">Mariana Lima</h2>
+                                    <p class="card-text">Tem interesse em desafios tecnológicos e trabalho em equipe. Gosta de colaborar na preparação e nos testes dos robôs.</p>
+                                    <p class="fw-semibold mb-2">Atividades:</p>
+                                    <ul>
+                                        <li><a class="link-success" href="detalhes-seguidor.html">Robô Seguidor de Linha</a></li>
+                                        <li><a class="link-success" href="detalhes-desafio.html">Desafio de Robótica</a></li>
+                                    </ul>
+                                    <button type="button" class="btn btn-outline-success mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#fotoModal3">Ampliar foto</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a class="btn btn-success" href="formularios.html#estudante">Formulário de estudante</a>
+                    </div>
+                </div>
+            </section>
+            <div class="b-example-divider"></div>
+            <section class="container py-5 px-4">
+                <h2 class="text-white pb-2 border-bottom">Galeria dos estudantes</h2>
+                <p class="text-white-50">Clique em "Ampliar foto" em qualquer card para abrir a imagem em uma janela do Bootstrap. Este é um recurso demonstrativo da interface.</p>
+            </section>
+            <div class="modal fade" id="fotoModal1" tabindex="-1" aria-labelledby="fotoTitulo1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-dark text-white">
+                        <div class="modal-header border-secondary">
+                            <h2 class="modal-title fs-5" id="fotoTitulo1">Lucas Andrade — imagem ilustrativa</h2>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                        </div>
+                        <div class="modal-body p-2">
+                            <img class="img-fluid rounded w-100" src="imgs/estudante_1.png" alt="Imagem ilustrativa de estudante montando um robô">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="fotoModal2" tabindex="-1" aria-labelledby="fotoTitulo2" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-dark text-white">
+                        <div class="modal-header border-secondary">
+                            <h2 class="modal-title fs-5" id="fotoTitulo2">Rafael Souza — imagem ilustrativa</h2>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                        </div>
+                        <div class="modal-body p-2">
+                            <img class="img-fluid rounded w-100" src="imgs/estudante_2.png" alt="Imagem ilustrativa de estudante apresentando um braço robótico">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="fotoModal3" tabindex="-1" aria-labelledby="fotoTitulo3" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-dark text-white">
+                        <div class="modal-header border-secondary">
+                            <h2 class="modal-title fs-5" id="fotoTitulo3">Mariana Lima — imagem ilustrativa</h2>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                        </div>
+                        <div class="modal-body p-2">
+                            <img class="img-fluid rounded w-100" src="imgs/estudante_3.png" alt="Imagem ilustrativa de estudante comemorando com uma medalha">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <div class="container footer">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="estudantes.html">Estudantes</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="atividades.html">Atividades</a></li>
+                </ul>
+                <div class="text-center">
+                    <p class="text-white mb-1">Laboratório de Robótica — IFMS</p>
+                    <p class="text-white-50 mb-2">Instituto Federal de Mato Grosso do Sul — Campus Campo Grande</p>
+                    <p class="text-white-50 mb-2">Desenvolvido por: João Vitor dos Reis Almeida e Matheus Maurilio Portilho Vieira</p>
+                    <p class="mb-2"><a href="https://www.instagram.com/robotican.cg/" target="_blank" rel="noopener noreferrer" class="footer-instagram">Instagram: @robotican.cg</a></p>
+                    <p class="text-white-50 small mb-0">© 2026 — Projeto acadêmico de Construção de Páginas Web 2</p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

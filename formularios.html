@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulários | Laboratório de Robótica - IFMS</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="styles/style.css">
+        <script defer src="scripts/estudante.js"></script>
+        <script defer src="scripts/atividade.js"></script>
+        <script defer src="scripts/participacao.js"></script>
+    </head>
+    <body>
+        <header class="p-3 bg-dark text-white sticky-top">
+            <div class="container-fluid px-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3">
+                    <a href="index.html" aria-label="Ir para a página inicial"><img src="imgs/IFMS_texto.png" alt="IFMS" width="250" class="img-fluid"></a>
+                    <nav aria-label="Menu principal">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-white" >Início</a></li>
+                            <li class="nav-item"><a href="sobre.html" class="nav-link px-2 text-white" >Sobre</a></li>
+                            <li class="nav-item"><a href="estudantes.html" class="nav-link px-2 text-white" >Estudantes</a></li>
+                            <li class="nav-item"><a href="atividades.html" class="nav-link px-2 text-white" >Atividades</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="b-example-divider"></div>
+            <section class="container py-5 px-4">
+                <h1 class="text-white pb-2 border-bottom">Formulários do Portal</h1>
+                <p class="text-white-50 mt-3">Nesta página estão os três formulários visuais solicitados: Estudante, Atividade e Participação.</p>
+                <p class="text-white-50 small">Os formulários são validados com JavaScript e, estando válidos, enviam os dados ao httpbin (serviço de testes) em uma nova aba. Use somente dados fictícios: o httpbin apenas devolve o que recebeu, não grava nada.</p>
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-6" id="estudante">
+                        <div class="form-panel p-4 rounded h-100">
+                            <h2 class="h4 mb-3">1. Formulário de Estudante</h2>
+                            <form id="form-estudante" action="https://httpbin.org/post" method="post" enctype="multipart/form-data" target="_blank" novalidate>
+                                <div class="mb-3">
+                                    <label for="nomeEstudante" class="form-label">Nome</label>
+                                    <input type="text" class="form-control" id="nomeEstudante" name="nome" placeholder="Nome completo">
+                                    <div class="invalid-feedback" id="erro-nome"></div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="minibio" class="form-label">Minibio</label>
+                                    <textarea class="form-control" id="minibio" name="minibio" rows="3" placeholder="Breve apresentação"></textarea>
+                                    <div class="invalid-feedback" id="erro-minibio"></div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="foto" class="form-label">Foto</label>
+                                    <input type="file" class="form-control" id="foto" name="foto" accept="image/*">
+                                    <div class="invalid-feedback" id="erro-foto"></div>
+                                </div>
+                                <button type="submit" class="btn btn-success">Enviar</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" id="atividade">
+                        <div class="form-panel p-4 rounded h-100">
+                            <h2 class="h4 mb-3">2. Formulário de Atividade</h2>
+                            <form id="form-atividade" action="https://httpbin.org/get" method="get" target="_blank" novalidate>
+                                <div class="mb-3">
+                                    <label class="form-label" for="tituloAtividade">Título</label>
+                                    <input type="text" class="form-control" id="tituloAtividade" name="titulo" placeholder="Título da atividade">
+                                    <div class="invalid-feedback" id="erro-titulo"></div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="tipoAtividade">Tipo</label>
+                                    <select class="form-select" id="tipoAtividade" name="tipo">
+                                        <option value="" selected>Escolha...</option>
+                                        <option value="projeto">Projeto</option>
+                                        <option value="oficina">Oficina</option>
+                                        <option value="competicao">Competição</option>
+                                    </select>
+                                    <div class="invalid-feedback" id="erro-tipo"></div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="descricaoAtividade">Descrição</label>
+                                    <textarea class="form-control" id="descricaoAtividade" name="descricao" rows="2"></textarea>
+                                    <div class="invalid-feedback" id="erro-descricao"></div>
+                                </div>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="dataInicio">Data de início</label>
+                                        <input type="date" class="form-control" id="dataInicio" name="data_inicio">
+                                        <div class="invalid-feedback" id="erro-data-inicio"></div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="dataFim">Data de fim</label>
+                                        <input type="date" class="form-control" id="dataFim" name="data_fim">
+                                        <div class="invalid-feedback" id="erro-data-fim"></div>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="situacao">Situação</label>
+                                    <select class="form-select" id="situacao" name="situacao">
+                                        <option value="" selected>Escolha...</option>
+                                        <option value="planejada">Planejada</option>
+                                        <option value="em_andamento">Em andamento</option>
+                                        <option value="concluida">Concluída</option>
+                                    </select>
+                                    <div class="invalid-feedback" id="erro-situacao"></div>
+                                </div>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="anoLetivo">Ano letivo</label>
+                                        <input type="number" class="form-control" id="anoLetivo" name="ano" min="2000" max="2100" placeholder="2026">
+                                        <div class="invalid-feedback" id="erro-ano"></div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label" for="semestreLetivo">Semestre</label>
+                                        <select class="form-select" id="semestreLetivo" name="semestre">
+                                            <option value="">Escolha...</option>
+                                            <option value="1">1º semestre</option>
+                                            <option value="2">2º semestre</option>
+                                        </select>
+                                        <div class="invalid-feedback" id="erro-semestre"></div>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-success">Enviar</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-12" id="participacao">
+                        <div class="form-panel p-4 rounded">
+                            <h2 class="h4 mb-3">3. Formulário de Participação</h2>
+                            <form id="form-participacao" action="https://httpbin.org/post" method="post" target="_blank" novalidate>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label for="participante" class="form-label">Estudante</label>
+                                        <select id="participante" name="estudante_id" class="form-select">
+                                            <option value="">Selecione...</option>
+                                            <option value="1">Lucas Andrade</option>
+                                            <option value="2">Rafael Souza</option>
+                                            <option value="3">Mariana Lima</option>
+                                        </select>
+                                        <div class="invalid-feedback" id="erro-estudante"></div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="participacaoAtividade" class="form-label">Atividade</label>
+                                        <select id="participacaoAtividade" name="atividade_id" class="form-select">
+                                            <option value="">Selecione...</option>
+                                            <option value="10">Robô Seguidor de Linha</option>
+                                            <option value="11">Braço Robótico</option>
+                                            <option value="12">Oficina de Arduino</option>
+                                            <option value="13">Desafio de Robótica</option>
+                                        </select>
+                                        <div class="invalid-feedback" id="erro-atividade"></div>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="funcao" class="form-label">Função do estudante</label>
+                                    <input type="text" class="form-control" id="funcao" name="funcao" placeholder="Ex.: Programação, testes, montagem">
+                                    <div class="invalid-feedback" id="erro-funcao"></div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contribuicao" class="form-label">Descrição da contribuição</label>
+                                    <textarea id="contribuicao" name="descricao_contribuicao" class="form-control" rows="3" placeholder="Descreva o que o estudante fez na atividade"></textarea>
+                                    <div class="invalid-feedback" id="erro-contribuicao"></div>
+                                </div>
+                                <button type="submit" class="btn btn-success">Enviar</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="container footer">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="estudantes.html">Estudantes</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="atividades.html">Atividades</a></li>
+                </ul>
+                <div class="text-center">
+                    <p class="text-white mb-1">Laboratório de Robótica — IFMS</p>
+                    <p class="text-white-50 mb-2">Instituto Federal de Mato Grosso do Sul — Campus Campo Grande</p>
+                    <p class="text-white-50 mb-2">Desenvolvido por: João Vitor dos Reis Almeida e Matheus Maurilio Portilho Vieira</p>
+                    <p class="mb-2"><a href="https://www.instagram.com/robotican.cg/" target="_blank" rel="noopener noreferrer" class="footer-instagram">Instagram: @robotican.cg</a></p>
+                    <p class="text-white-50 small mb-0">© 2026 — Projeto acadêmico de Construção de Páginas Web 2</p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

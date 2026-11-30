@@ -1,0 +1,73 @@
+body {
+    background-color: #171C22;
+    color: #ffffff;
+}
+
+.b-example-divider {
+    width: 100%;
+    height: 3rem;
+    background: rgba(0, 0, 0, 0.1);
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.container-principal img {
+    border-radius: 1rem;
+}
+
+.hero-title span {
+    color: #32A041;
+}
+.btn-ifms {
+    background: #32A041;
+    border-color: #32A041;
+}
+.btn-ifms:hover {
+    background: #268636;
+    border-color: #268636;
+}
+
+.feature-icon {
+    height: 56px;
+    width: 56px;
+    background: #32A041;
+    border-radius: .75rem;
+}
+.feature-icon img {
+    height: 32px;
+    width: 32px;
+    object-fit: contain;
+}
+
+.card, .card-body, .form-panel {
+    background-color: #1A2027;
+    color: white;
+    border-color: #383F48;
+}
+.foto-estudante { height: 225px; object-fit: cover; }
+
+.pagina-icone {
+    width: 50px;
+    height: 50px;
+    background: #198754;
+    color: white;
+}
+.pagina-link, .footer-instagram {
+    color: #4ade80;
+    text-decoration: none;
+}
+
+.pagina-link:hover, .footer-instagram:hover{
+    color: #86efac;
+    text-decoration: underline;
+}
+
+section[id], div[id] {
+    scroll-margin-top: 120px;
+}
+
+.ajustar-responsividade{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}

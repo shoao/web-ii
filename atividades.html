@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Atividades | Laboratório de Robótica - IFMS</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="styles/style.css">
+        <script defer src="scripts/filtro.js"></script>
+    </head>
+    <body>
+        <header class="p-3 bg-dark text-white sticky-top">
+            <div class="container-fluid px-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3">
+                    <a href="index.html" aria-label="Ir para a página inicial"><img src="imgs/IFMS_texto.png" alt="IFMS" width="250" class="img-fluid"></a>
+                    <nav aria-label="Menu principal">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item"><a href="index.html" class="nav-link px-2 text-white" >Início</a></li>
+                            <li class="nav-item"><a href="sobre.html" class="nav-link px-2 text-white" >Sobre</a></li>
+                            <li class="nav-item"><a href="estudantes.html" class="nav-link px-2 text-white" >Estudantes</a></li>
+                            <li class="nav-item"><a href="atividades.html" class="nav-link px-2 text-success fw-bold" aria-current="page">Atividades</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="b-example-divider"></div>
+            <section class="container py-5 px-4">
+                <h1 class="text-white pb-2 border-bottom">Atividades do Laboratório</h1>
+                <p class="text-white-50 mt-3">Confira exemplos de projetos, oficinas e competições de robótica.</p>
+                <p class="text-white-50 small">Todas as atividades, datas e participações nesta página são fictícias e servem apenas para demonstrar a interface.</p>
+                <div class="row g-3 align-items-end my-3">
+                    <div class="col-sm-6 col-md-4">
+                        <label for="filtroTipo" class="form-label text-white">Filtrar por tipo</label>
+                        <select id="filtroTipo" class="form-select">
+                            <option value="Todos">Todas as atividades</option>
+                            <option value="Projeto">Projetos</option>
+                            <option value="Oficina">Oficinas</option>
+                            <option value="Competição">Competições</option>
+                        </select>
+                    </div>
+                    <div class="col-sm-auto">
+                        <button type="button" class="btn btn-outline-light" id="limparFiltro">Limpar filtro</button>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 g-4" id="listaAtividades">
+                    <div class="col atividade-card" data-tipo="Projeto">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-success">Projeto</span>
+                                    <span class="badge text-bg-success">Em andamento</span>
+                                </div>
+                                <h2 class="h5 card-title">Robô Seguidor de Linha</h2>
+                                <p class="card-text">Construção de um robô capaz de seguir uma linha usando sensores e programação. O projeto envolve montagem, testes e ajustes do percurso.</p>
+                                <p class="small text-white-50 mb-1"><strong>Início:</strong> 10/08/2026 &nbsp; <strong>Fim:</strong> 10/12/2026</p>
+                                <p class="small text-white-50"><strong>Período letivo:</strong> 2026 — 2º semestre</p>
+                                <a class="btn btn-success mt-auto align-self-start" href="detalhes-seguidor.html">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col atividade-card" data-tipo="Projeto">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-success">Projeto</span>
+                                    <span class="badge text-bg-success">Em andamento</span>
+                                </div>
+                                <h2 class="h5 card-title">Braço Robótico</h2>
+                                <p class="card-text">Montagem de um braço robótico simples para estudar mecanismos, motores e movimentos controlados.</p>
+                                <p class="small text-white-50 mb-1"><strong>Início:</strong> 01/09/2026 &nbsp; <strong>Fim:</strong> 30/11/2026</p>
+                                <p class="small text-white-50"><strong>Período letivo:</strong> 2026 — 2º semestre</p>
+                                <a class="btn btn-success mt-auto align-self-start" href="detalhes-braco.html">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col atividade-card" data-tipo="Oficina">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-success">Oficina</span>
+                                    <span class="badge text-bg-secondary">Concluída</span>
+                                </div>
+                                <h2 class="h5 card-title">Oficina de Arduino</h2>
+                                <p class="card-text">Atividade introdutória de programação de placas e montagem de circuitos, com exercícios práticos usando sensores e componentes.</p>
+                                <p class="small text-white-50 mb-1"><strong>Início:</strong> 08/04/2026 &nbsp; <strong>Fim:</strong> 22/04/2026</p>
+                                <p class="small text-white-50"><strong>Período letivo:</strong> 2026 — 1º semestre</p>
+                                <a class="btn btn-success mt-auto align-self-start" href="detalhes-arduino.html">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col atividade-card" data-tipo="Competição">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-success">Competição</span>
+                                    <span class="badge text-bg-warning">Planejada</span>
+                                </div>
+                                <h2 class="h5 card-title">Desafio de Robótica</h2>
+                                <p class="card-text">Preparação de protótipos para um desafio demonstrativo de robótica, com atividades de teste e trabalho em equipe.</p>
+                                <p class="small text-white-50 mb-1"><strong>Início:</strong> 20/10/2026 &nbsp; <strong>Fim:</strong> 20/11/2026</p>
+                                <p class="small text-white-50"><strong>Período letivo:</strong> 2026 — 2º semestre</p>
+                                <a class="btn btn-success mt-auto align-self-start" href="detalhes-desafio.html">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-white-50 mt-3 d-none" id="semAtividades">Nenhuma atividade encontrada.</p>
+                <div class="mt-4">
+                    <a href="formularios.html#atividade" class="btn btn-success">Formulário de atividade</a>
+                    <a href="formularios.html#participacao" class="btn btn-outline-light ms-2">Formulário de participação</a>
+                </div>
+            </section>
+        </main>
+        <div class="container footer">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="estudantes.html">Estudantes</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 text-white-50" href="atividades.html">Atividades</a></li>
+                </ul>
+                <div class="text-center">
+                    <p class="text-white mb-1">Laboratório de Robótica — IFMS</p>
+                    <p class="text-white-50 mb-2">Instituto Federal de Mato Grosso do Sul — Campus Campo Grande</p>
+                    <p class="text-white-50 mb-2">Desenvolvido por: João Vitor dos Reis Almeida e Matheus Maurilio Portilho Vieira</p>
+                    <p class="mb-2"><a href="https://www.instagram.com/robotican.cg/" target="_blank" rel="noopener noreferrer" class="footer-instagram">Instagram: @robotican.cg</a></p>
+                    <p class="text-white-50 small mb-0">© 2026 — Projeto acadêmico de Construção de Páginas Web 2</p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
